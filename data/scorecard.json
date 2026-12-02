@@ -3,8 +3,8 @@
     "date": "2026-12-02",
     "dateLabel": "Wed 02 Dec",
     "predicted": 0.2,
-    "actual": null,
-    "result": "pending",
+    "actual": 0.888,
+    "result": "correct",
     "confidence": "Low",
     "recommendation": "NEUTRAL",
     "technicalBias": "NEUTRAL",
@@ -17,8 +17,8 @@
       "Warren Buffett death removes macro uncertainty element; mixed sentiment impact"
     ],
     "narrative": "OMX30 faces conflicting signals on Wednesday morning. Asian markets ended firmly bid (+0.92% to +2.17%) while European opens showed weakness (DAX -0.27%, CAC -0.07%), with correlation at +0.48% offering mild support. The index holds +4.0% above its 200-MA and +1.1% above 50-MA in structural bull territory, but weak ADX (7.8) with bearish directional index bias signals low-conviction moves. US 10Y yields have spiked 266bp to 5.054%\u2014a sharp move that widens bank NIM but compresses tech/real estate valuations. Oil's -4.00% decline and copper's +2.03% gain create divergent sector pressures. RSI at 48 and MACD below signal suggest neutral momentum; risk/reward is balanced.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3341.63,
+    "magnitudeError": 0.688,
     "sectorImpacts": [
       {
         "sector": "Banks",
