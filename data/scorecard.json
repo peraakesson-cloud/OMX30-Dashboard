@@ -3,8 +3,8 @@
     "date": "2026-12-03",
     "dateLabel": "Thu 03 Dec",
     "predicted": 0.6,
-    "actual": null,
-    "result": "pending",
+    "actual": 0.815,
+    "result": "correct",
     "confidence": "Medium",
     "recommendation": "BULLISH",
     "technicalBias": "NEUTRAL",
@@ -16,8 +16,8 @@
       "OMX30 remains in structural bull regime (+4.8% vs 200-MA) with MACD above signal, though ADX weakness (9.8) and Stochastic overbought (K=83.6) warrant caution"
     ],
     "narrative": "OMX30 faces a constructive but cautiously overbought setup this morning. Continental European strength (CAC +1.72%) and a weaker USD-driven rally in Scandinavia provide positive momentum, while US yields have spiked 43bp overnight\u2014a material tailwind for Swedish banks' net interest margins but a DCF headwind for tech and real estate. Copper's +1.37% surge benefits Boliden directly, and USD/SEK at 10.36 favors export-heavy industrials. However, technical warning signs are flashing: Stochastic K at 83.6 signals overbought conditions, ADX at 9.8 indicates weak trend structure, and the index sits 96% of its 52-week range with just -0.7% cushion to recent highs. NASDAQ's -0.45% and broader risk-off in Asia (Hang Seng -1.00%) inject caution despite European resilience.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3362.48,
+    "magnitudeError": 0.215,
     "sectorImpacts": [
       {
         "sector": "Banks",
