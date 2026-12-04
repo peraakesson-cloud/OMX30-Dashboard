@@ -1,5 +1,204 @@
 [
   {
+    "date": "2026-12-04",
+    "dateLabel": "Fri 04 Dec",
+    "predicted": 0.2,
+    "actual": null,
+    "result": "pending",
+    "confidence": "Low",
+    "recommendation": "NEUTRAL",
+    "technicalBias": "MIXED",
+    "correlationBias": "BEARISH",
+    "drivers": [
+      "Asian weakness (-2.57% Nikkei, -1.03% Shanghai) offsetting modest European gains",
+      "Overbought stochastic (K=98.7) with weak ADX (5.1) signals mean-reversion risk",
+      "USD/SEK strength (+0.53%) supports exporters but commodity selloff (-3.29% oil, -2.62% gold) weighs on industrials and mining",
+      "Encryption/cyber security headlines create tech sector uncertainty"
+    ],
+    "narrative": "OMX30 faces conflicting signals this Friday morning. While the index sits +5.6% above its 200-day moving average in a bull regime, technical overbought conditions (Stochastic K=98.7, %B=0.81 upper half) combined with weak ADX (5.1) suggest limited directional conviction. Asian equity collapse overnight (-2.57% Nikkei, -1.03% Shanghai) creates negative sentiment spillover, though European bourses held modest gains. The correlation signal turns bearish (-0.255%) as risk-off mood persists. Commodity weakness (oil -3.29%, gold -2.62%, copper -1.54%) pressures industrials and mining while USD/SEK strength (+0.53%) provides only partial offset for large-cap exporters. Watch for mean-reversion pullback given overbought technicals and weak trend confirmation.",
+    "omxClose": null,
+    "magnitudeError": null,
+    "sectorImpacts": [
+      {
+        "sector": "Industrials",
+        "stocks": [
+          "Atlas Copco A",
+          "Volvo B",
+          "Sandvik"
+        ],
+        "direction": "NEGATIVE",
+        "magnitude": "Moderate",
+        "reason": "Oil -3.29% raises input cost expectations; Brent 89.88 lowest in recent period pressures margin guidance. USD/SEK +0.53% provides partial export offset but insufficient to override commodity headwind.",
+        "keyDriver": "oil_down"
+      },
+      {
+        "sector": "Banks",
+        "stocks": [
+          "SEB A",
+          "Handelsbanken A",
+          "Swedbank A"
+        ],
+        "direction": "NEUTRAL",
+        "magnitude": "Minimal",
+        "reason": "US 10Y yield flat at 5.076% (no change). NIM drivers absent today. Currency strength (USD/SEK +0.53%) marginally supports cross-border lending but insufficient for material positive move.",
+        "keyDriver": "yields_flat"
+      },
+      {
+        "sector": "Mining & Materials",
+        "stocks": [
+          "Boliden",
+          "SSAB A"
+        ],
+        "direction": "NEGATIVE",
+        "magnitude": "Strong",
+        "reason": "Gold -2.62% (3672) and copper -1.54% (5.532) deliver direct revenue headwind. SSAB exposed to both copper and steel input deflation. Boliden sell-off likely despite overbought technicals\u2014rebound watch for mean-reversion trade.",
+        "keyDriver": "commodities_down"
+      },
+      {
+        "sector": "Tech & Telecom",
+        "stocks": [
+          "Ericsson B",
+          "Hexagon B",
+          "Sinch"
+        ],
+        "direction": "NEGATIVE",
+        "magnitude": "Moderate",
+        "reason": "NASDAQ +0.34% provides minor support but encryption/cyber security headlines (OpenAI, Anthropic disclosures, banking cyber overhaul) create sector-specific overhang. Banks facing multibillion-dollar cyber costs may cut capex on telecom/tech infrastructure.",
+        "keyDriver": "sentiment_negative"
+      },
+      {
+        "sector": "Real Estate",
+        "stocks": [
+          "Fastighets AB Balder",
+          "Castellum"
+        ],
+        "direction": "NEUTRAL",
+        "magnitude": "Minimal",
+        "reason": "Rates unchanged; no refinancing pressure today. Slight positive from risk-off (defensive rotation) but overshadowed by equity market weakness. Hold sideways.",
+        "keyDriver": "yields_flat"
+      },
+      {
+        "sector": "Pharma",
+        "stocks": [
+          "AstraZeneca",
+          "Essity B"
+        ],
+        "direction": "POSITIVE",
+        "magnitude": "Slight",
+        "reason": "Asian selloff and negative correlation signal (-0.255%) trigger defensive rotation. Pharma/healthcare offers low-volatility yield in risk-off environment. Modest bid likely but volume constrained by Friday.",
+        "keyDriver": "risk_off"
+      }
+    ],
+    "marketSnapshot": {
+      "DAX 40": {
+        "change": 0.044,
+        "corr": 0.89,
+        "region": "Europe"
+      },
+      "CAC 40": {
+        "change": 0.078,
+        "corr": 0.85,
+        "region": "Europe"
+      },
+      "FTSE 100": {
+        "change": 0.022,
+        "corr": 0.78,
+        "region": "Europe"
+      },
+      "S&P 500": {
+        "change": 0.064,
+        "corr": 0.52,
+        "region": "Americas"
+      },
+      "Dow Jones": {
+        "change": -0.196,
+        "corr": 0.51,
+        "region": "Americas"
+      },
+      "NASDAQ": {
+        "change": 0.34,
+        "corr": 0.49,
+        "region": "Americas"
+      },
+      "Nikkei 225": {
+        "change": -2.567,
+        "corr": 0.38,
+        "region": "Asia"
+      },
+      "Hang Seng": {
+        "change": -0.905,
+        "corr": 0.31,
+        "region": "Asia"
+      },
+      "Shanghai": {
+        "change": -1.031,
+        "corr": 0.22,
+        "region": "Asia"
+      }
+    },
+    "technicals": {
+      "rsi": {
+        "value": 50.54,
+        "signal": "neutral"
+      },
+      "macd": {
+        "macd": 10.7837,
+        "signal": 1.4803,
+        "histogram": 9.3033,
+        "crossover": "none",
+        "above_signal": true
+      },
+      "bollinger": {
+        "upper": 3405.06,
+        "middle": 3291.5,
+        "lower": 3177.94,
+        "pct_b": 0.813,
+        "band_width": 6.9,
+        "position": "upper_half"
+      },
+      "moving_averages": {
+        "ma50": 3272.51,
+        "ma50_pct": 2.75,
+        "above_ma50": true,
+        "ma200": 3183.2,
+        "ma200_pct": 5.63,
+        "above_ma200": true,
+        "cross": "none"
+      },
+      "adx": {
+        "adx": 5.11,
+        "plus_di": 26.35,
+        "minus_di": 29.19,
+        "trend_strength": "weak",
+        "bullish_trend": false
+      },
+      "stochastic": {
+        "k": 98.7,
+        "d": 84.18,
+        "zone": "overbought",
+        "k_above_d": true
+      },
+      "roc90": {
+        "value": 3.99,
+        "signal": "neutral"
+      },
+      "week52": {
+        "high52": 3362.48,
+        "low52": 2779.82,
+        "pct_from_high": 0.0,
+        "pct_from_low": 20.96,
+        "pct_of_range": 100.0
+      }
+    },
+    "technicalSummary": [
+      "MACD above signal",
+      "Above 200-MA (+5.6%)",
+      "Above 50-MA (+2.8%)",
+      "ADX 5 (weak trend, bearish bias)",
+      "Stochastic overbought (K=99)"
+    ]
+  },
+  {
     "date": "2026-12-03",
     "dateLabel": "Thu 03 Dec",
     "predicted": 0.6,
@@ -5909,206 +6108,6 @@
       "Below 50-MA (-3.3%)",
       "ADX 24 (moderate trend, bearish bias)",
       "Stochastic oversold (K=2)"
-    ]
-  },
-  {
-    "date": "2026-10-22",
-    "dateLabel": "Thu 22 Oct",
-    "predicted": -0.4,
-    "actual": -2.506,
-    "result": "correct",
-    "confidence": "Low",
-    "recommendation": "NEUTRAL",
-    "technicalBias": "BEARISH",
-    "correlationBias": "BEARISH",
-    "drivers": [
-      "European equity weakness (DAX -0.95%, CAC -1.39%) with high correlation (r=0.85-0.89)",
-      "OMX30 oversold technicals: Stochastic K=10.6 (oversold), RSI 39.34 (approaching 30), price below lower Bollinger Band",
-      "Rising US yields (+57bp to 5.146%) pressuring tech/DCF valuations amid NASDAQ strength disconnect",
-      "Elevated volatility (VIX +9.77% to 18.31) and negative correlation signal (-0.700%) despite US equity resilience",
-      "ADX 22.5 with bearish DI bias and moderate directional weakness; price -2.7% below 50-MA"
-    ],
-    "narrative": "OMX30 faces a compressed risk/reward this morning despite US market strength. Continental European weakness (DAX, CAC) correlates highly with Swedish equities and will likely dominate the open over transatlantic divergence. Technically, the index is deeply oversold (Stochastic K=10.6, RSI 39.34) and trading below its lower Bollinger Band, signaling potential mean reversion bounce, but ADX=22.5 with bearish DI tone and price -2.7% below the 50-MA (3180) suggest the primary trend remains pressured. US 10Y yield spike to 5.146% is a double-edged sword: positive for banks but negative DCF drag on tech/growth names. The negative correlation signal (-0.700%) and elevated VIX (+9.77%) amplify downside tail risk, particularly if Jobless Claims data disappoints at 14:30 CET.",
-    "omxClose": 3162.78,
-    "magnitudeError": 2.106,
-    "sectorImpacts": [
-      {
-        "sector": "Banks",
-        "stocks": [
-          "SEB A",
-          "Handelsbanken A",
-          "Swedbank A"
-        ],
-        "direction": "POSITIVE",
-        "magnitude": "Modest",
-        "reason": "US 10Y yield +57bp to 5.146% widens net interest margin expectations; however, global risk-off and European bank weakness temper gains.",
-        "keyDriver": "yields_up"
-      },
-      {
-        "sector": "Industrials",
-        "stocks": [
-          "Atlas Copco A",
-          "Volvo B",
-          "Sandvik"
-        ],
-        "direction": "NEGATIVE",
-        "magnitude": "Moderate",
-        "reason": "Brent oil +2.74% (input cost pressure), Copper -1.59% (demand signal), and European industrial weakness offset mild USD/SEK strength (+0.04%).",
-        "keyDriver": "oil_up_copper_down"
-      },
-      {
-        "sector": "Tech & Telecom",
-        "stocks": [
-          "Ericsson B",
-          "Hexagon B",
-          "Sinch"
-        ],
-        "direction": "NEGATIVE",
-        "magnitude": "Moderate",
-        "reason": "NASDAQ +1.05% but US 10Y yield spike (+57bp) triggers DCF compression; MACD below signal line and oversold technicals add selling pressure.",
-        "keyDriver": "yields_up_macd_bearish"
-      },
-      {
-        "sector": "Real Estate",
-        "stocks": [
-          "Fastighets AB Balder",
-          "Castellum"
-        ],
-        "direction": "NEGATIVE",
-        "magnitude": "Moderate",
-        "reason": "Rising US yields (+57bp) suggest higher SEK refinancing costs; global risk-off tightens credit conditions.",
-        "keyDriver": "yields_up"
-      },
-      {
-        "sector": "Mining & Materials",
-        "stocks": [
-          "Boliden",
-          "SSAB A"
-        ],
-        "direction": "NEUTRAL",
-        "magnitude": "Weak",
-        "reason": "Gold -1.02% (headwind), Copper -1.59% (headwind), but Brent +2.74% provides mixed signal. Oversold technicals favor bounce but commodity weakness dominates.",
-        "keyDriver": "commodities_mixed"
-      },
-      {
-        "sector": "Consumer & Retail",
-        "stocks": [
-          "H&M B",
-          "EVO Gaming"
-        ],
-        "direction": "NEGATIVE",
-        "magnitude": "Modest",
-        "reason": "Brent oil +2.74% pressures discretionary spending; risk-off sentiment and weak EUR/SEK (-0.02%) hurt H&M sourcing.",
-        "keyDriver": "oil_up_eur_weak"
-      }
-    ],
-    "marketSnapshot": {
-      "DAX 40": {
-        "change": -0.95,
-        "corr": 0.89,
-        "region": "Europe"
-      },
-      "CAC 40": {
-        "change": -1.391,
-        "corr": 0.85,
-        "region": "Europe"
-      },
-      "FTSE 100": {
-        "change": -0.425,
-        "corr": 0.78,
-        "region": "Europe"
-      },
-      "S&P 500": {
-        "change": 0.578,
-        "corr": 0.52,
-        "region": "Americas"
-      },
-      "Dow Jones": {
-        "change": 0.686,
-        "corr": 0.51,
-        "region": "Americas"
-      },
-      "NASDAQ": {
-        "change": 1.052,
-        "corr": 0.49,
-        "region": "Americas"
-      },
-      "Nikkei 225": {
-        "change": -2.651,
-        "corr": 0.38,
-        "region": "Asia"
-      },
-      "Hang Seng": {
-        "change": -3.032,
-        "corr": 0.31,
-        "region": "Asia"
-      },
-      "Shanghai": {
-        "change": -1.481,
-        "corr": 0.22,
-        "region": "Asia"
-      }
-    },
-    "technicals": {
-      "rsi": {
-        "value": 39.34,
-        "signal": "neutral"
-      },
-      "macd": {
-        "macd": -9.9062,
-        "signal": -4.2351,
-        "histogram": -5.6711,
-        "crossover": "none",
-        "above_signal": false
-      },
-      "bollinger": {
-        "upper": 3318.02,
-        "middle": 3257.64,
-        "lower": 3197.27,
-        "pct_b": -0.131,
-        "band_width": 3.71,
-        "position": "below_lower"
-      },
-      "moving_averages": {
-        "ma50": 3270.87,
-        "ma50_pct": -2.74,
-        "above_ma50": false,
-        "ma200": 3150.04,
-        "ma200_pct": 1.0,
-        "above_ma200": true,
-        "cross": "none"
-      },
-      "adx": {
-        "adx": 22.53,
-        "plus_di": 24.97,
-        "minus_di": 39.5,
-        "trend_strength": "moderate",
-        "bullish_trend": false
-      },
-      "stochastic": {
-        "k": 10.62,
-        "d": 32.53,
-        "zone": "oversold",
-        "k_above_d": false
-      },
-      "roc90": {
-        "value": 0.64,
-        "signal": "neutral"
-      },
-      "week52": {
-        "high52": 3335.94,
-        "low52": 2673.73,
-        "pct_from_high": -4.63,
-        "pct_from_low": 18.99,
-        "pct_of_range": 76.7
-      }
-    },
-    "technicalSummary": [
-      "MACD below signal",
-      "Above 200-MA (+1.0%)",
-      "Below 50-MA (-2.7%)",
-      "ADX 23 (moderate trend, bearish bias)",
-      "Stochastic oversold (K=11)"
     ]
   }
 ]
