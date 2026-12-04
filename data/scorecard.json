@@ -3,8 +3,8 @@
     "date": "2026-12-04",
     "dateLabel": "Fri 04 Dec",
     "predicted": 0.2,
-    "actual": null,
-    "result": "pending",
+    "actual": 0.815,
+    "result": "correct",
     "confidence": "Low",
     "recommendation": "NEUTRAL",
     "technicalBias": "MIXED",
@@ -16,8 +16,8 @@
       "Encryption/cyber security headlines create tech sector uncertainty"
     ],
     "narrative": "OMX30 faces conflicting signals this Friday morning. While the index sits +5.6% above its 200-day moving average in a bull regime, technical overbought conditions (Stochastic K=98.7, %B=0.81 upper half) combined with weak ADX (5.1) suggest limited directional conviction. Asian equity collapse overnight (-2.57% Nikkei, -1.03% Shanghai) creates negative sentiment spillover, though European bourses held modest gains. The correlation signal turns bearish (-0.255%) as risk-off mood persists. Commodity weakness (oil -3.29%, gold -2.62%, copper -1.54%) pressures industrials and mining while USD/SEK strength (+0.53%) provides only partial offset for large-cap exporters. Watch for mean-reversion pullback given overbought technicals and weak trend confirmation.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3362.48,
+    "magnitudeError": 0.615,
     "sectorImpacts": [
       {
         "sector": "Industrials",
