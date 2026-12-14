@@ -1,5 +1,192 @@
 [
   {
+    "date": "2026-12-14",
+    "dateLabel": "Mon 14 Dec",
+    "predicted": -0.2,
+    "actual": null,
+    "result": "pending",
+    "confidence": "Medium",
+    "recommendation": "NEUTRAL",
+    "technicalBias": "NEUTRAL",
+    "correlationBias": "BEARISH",
+    "drivers": [
+      "Global risk-off with broad selloff across DAX (-1.13%), S&P 500 (-1.16%), NASDAQ (-1.18%), and sharp Nikkei decline (-3.76%)",
+      "USD strength (USD/SEK +0.41%, DXY +0.40%) supports exporters but weighed by overall risk sentiment",
+      "Weak technical momentum: ADX 5.9 (weak conviction), RSI 53.91 (neutral), Stochastic overbought signal (D=69.3), commodity weakness (-1.68% gold, -1.72% copper)",
+      "VIX spike to 24.61 (+5.85%) and yield compression (US 10Y -0.49%) signal defensive positioning despite OMX30 at +3.1% vs 200-MA"
+    ],
+    "narrative": "OMX30 faces headwinds from synchronized global equity weakness and elevated uncertainty around geopolitical tensions (Putin/Trump/UK AI warnings). While the index remains in a bull structure (+3.1% above 200-MA) and technicals show MACD above signal, the weak ADX (5.9) means conviction is low and trend is fragile. VIX spike and commodity selloff (gold, copper) suggest risk-off rotation toward safety, pressuring industrials and cyclicals. Banks may see modest support from wider yield spreads, but defensives (AstraZeneca, Essity) likely to outperform in this environment. Opening expected slightly negative as European heavyweights (DAX, CAC) roll through Monday's red session.",
+    "omxClose": null,
+    "magnitudeError": null,
+    "sectorImpacts": [
+      {
+        "sector": "Banks",
+        "stocks": [
+          "SEB A",
+          "Handelsbanken A",
+          "Swedbank A"
+        ],
+        "direction": "NEUTRAL",
+        "magnitude": "Minor",
+        "reason": "US 10Y yield compression (-0.49%) normally negative for NIM, but Swedish rates may hold ground. Risk-off sentiment offsets modest benefit from rate volatility.",
+        "keyDriver": "yields_down_offsetby_risk_off"
+      },
+      {
+        "sector": "Industrials",
+        "stocks": [
+          "Atlas Copco A",
+          "Volvo B",
+          "Sandvik"
+        ],
+        "direction": "NEGATIVE",
+        "magnitude": "Moderate",
+        "reason": "DAX -1.13% (top correlation 0.89), cyclical weakness, and weak ADX (5.9 reduces confidence by 30%). USD/SEK strength (+0.41%) provides minimal offset against broad risk-off.",
+        "keyDriver": "global_equity_weakness_weak_conviction"
+      },
+      {
+        "sector": "Pharma & Defensive",
+        "stocks": [
+          "AstraZeneca",
+          "Essity B"
+        ],
+        "direction": "POSITIVE",
+        "magnitude": "Moderate",
+        "reason": "Classic risk-off rotation into defensives; VIX spike (24.61) and geopolitical uncertainty favor non-cyclicals.",
+        "keyDriver": "risk_off_defensive_rotation"
+      },
+      {
+        "sector": "Mining & Materials",
+        "stocks": [
+          "Boliden",
+          "SSAB A"
+        ],
+        "direction": "NEGATIVE",
+        "magnitude": "Moderate",
+        "reason": "Gold -1.68%, copper -1.72% severely outweigh currency tailwinds; commodity weakness is primary driver for this sector.",
+        "keyDriver": "commodity_selloff"
+      },
+      {
+        "sector": "Tech & Telecom",
+        "stocks": [
+          "Ericsson B",
+          "Hexagon B",
+          "Sinch"
+        ],
+        "direction": "NEGATIVE",
+        "magnitude": "Moderate",
+        "reason": "NASDAQ -1.18%, elevated VIX, and DCF compression from yield moves pressure valuations despite USD/SEK strength.",
+        "keyDriver": "nasdaq_weakness_dcf_compression"
+      }
+    ],
+    "marketSnapshot": {
+      "DAX 40": {
+        "change": -1.13,
+        "corr": 0.89,
+        "region": "Europe"
+      },
+      "CAC 40": {
+        "change": -0.369,
+        "corr": 0.85,
+        "region": "Europe"
+      },
+      "FTSE 100": {
+        "change": -0.308,
+        "corr": 0.78,
+        "region": "Europe"
+      },
+      "S&P 500": {
+        "change": -1.155,
+        "corr": 0.52,
+        "region": "Americas"
+      },
+      "Dow Jones": {
+        "change": -1.009,
+        "corr": 0.51,
+        "region": "Americas"
+      },
+      "NASDAQ": {
+        "change": -1.184,
+        "corr": 0.49,
+        "region": "Americas"
+      },
+      "Nikkei 225": {
+        "change": -3.761,
+        "corr": 0.38,
+        "region": "Asia"
+      },
+      "Hang Seng": {
+        "change": -0.879,
+        "corr": 0.31,
+        "region": "Asia"
+      },
+      "Shanghai": {
+        "change": -0.646,
+        "corr": 0.22,
+        "region": "Asia"
+      }
+    },
+    "technicals": {
+      "rsi": {
+        "value": 53.91,
+        "signal": "neutral"
+      },
+      "macd": {
+        "macd": 14.9377,
+        "signal": 13.7275,
+        "histogram": 1.2102,
+        "crossover": "none",
+        "above_signal": true
+      },
+      "bollinger": {
+        "upper": 3409.97,
+        "middle": 3294.21,
+        "lower": 3178.46,
+        "pct_b": 0.473,
+        "band_width": 7.03,
+        "position": "lower_half"
+      },
+      "moving_averages": {
+        "ma50": 3280.89,
+        "ma50_pct": 0.21,
+        "above_ma50": true,
+        "ma200": 3187.57,
+        "ma200_pct": 3.15,
+        "above_ma200": true,
+        "cross": "none"
+      },
+      "adx": {
+        "adx": 5.89,
+        "plus_di": 25.13,
+        "minus_di": 22.34,
+        "trend_strength": "weak",
+        "bullish_trend": true
+      },
+      "stochastic": {
+        "k": 51.36,
+        "d": 69.3,
+        "zone": "neutral",
+        "k_above_d": false
+      },
+      "roc90": {
+        "value": -0.74,
+        "signal": "neutral"
+      },
+      "week52": {
+        "high52": 3362.48,
+        "low52": 2794.95,
+        "pct_from_high": -2.22,
+        "pct_from_low": 17.64,
+        "pct_of_range": 86.9
+      }
+    },
+    "technicalSummary": [
+      "MACD above signal",
+      "Above 200-MA (+3.1%)",
+      "Above 50-MA (+0.2%)",
+      "ADX 6 (weak trend, bullish bias)"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "dateLabel": "Fri 11 Dec",
     "predicted": 0.2,
@@ -5908,216 +6095,6 @@
       "Above 200-MA (+3.4%)",
       "Below 50-MA (-0.1%)",
       "ADX 10 (weak trend, bearish bias)"
-    ]
-  },
-  {
-    "date": "2026-10-30",
-    "dateLabel": "Fri 30 Oct",
-    "predicted": -0.2,
-    "actual": -0.288,
-    "result": "correct",
-    "confidence": "Low",
-    "recommendation": "NEUTRAL",
-    "technicalBias": "NEUTRAL",
-    "correlationBias": "BEARISH",
-    "drivers": [
-      "Weak global macro backdrop: DAX -0.56%, NASDAQ -1.38%, Nikkei -2.12%",
-      "Risk-off sentiment: VIX +6.98% to 18.4, yield compression (-111bp on US 10Y)",
-      "OMX30 structural weakness: -0.1% vs 50-MA despite +3.5% vs 200-MA",
-      "Weak ADX (2.1) significantly reduces directional conviction and magnitude",
-      "Cryptocurrency/fintech contagion risk: Binance $6.3bn heist headline noise"
-    ],
-    "narrative": "OMX30 opens in a precarious setup: technically in a bull regime (+3.5% above 200-MA) but operationally exhausted (-0.1% below 50-MA) with critically weak ADX (2.1). The global backdrop is decidedly risk-off\u2014DAX, NASDAQ, and Nikkei all negative overnight\u2014while VIX spiked +6.98%, signaling investor de-risking. US 10Y yields fell 111bp, typically a flight-to-safety signal that helps tech/growth but pressures bank NIM expansion. With RSI at 49.47 (neutral but near equilibrium), MACD above signal, and the index sitting 90% of 52-week range, there's no clear directional push. The Binance hack narrative adds tail-risk noise for fintech-exposed names. Expect choppy, range-bound trading with a mild downside bias.",
-    "omxClose": 3271.4,
-    "magnitudeError": 0.088,
-    "sectorImpacts": [
-      {
-        "sector": "Banks",
-        "stocks": [
-          "SEB A",
-          "Handelsbanken A",
-          "Swedbank A"
-        ],
-        "direction": "NEUTRAL",
-        "magnitude": "Low",
-        "reason": "US 10Y yield fell 111bp, which normally compresses NIM but also signals flight-to-safety favoring bank stability. Conflicting signals neutralize any directional call.",
-        "keyDriver": "yields_down_ambiguous"
-      },
-      {
-        "sector": "Industrials",
-        "stocks": [
-          "Atlas Copco A",
-          "Volvo B",
-          "Sandvik"
-        ],
-        "direction": "NEGATIVE",
-        "magnitude": "Moderate",
-        "reason": "Global growth weakness (DAX, NASDAQ, Nikkei all down) and weak ADX crimp industrial demand outlook. Brent down 1.37% and copper down 0.92% reflect softening input demand. Weak USD/SEK helps marginally but doesn't offset macro headwinds.",
-        "keyDriver": "weak_macro_ADX_penalty"
-      },
-      {
-        "sector": "Tech & Telecom",
-        "stocks": [
-          "Ericsson B",
-          "Hexagon B",
-          "Sinch"
-        ],
-        "direction": "NEGATIVE",
-        "magnitude": "Moderate",
-        "reason": "NASDAQ -1.38% overnight creates negative sentiment spillover. VIX spike indicates risk-off mood that pressures growth/tech multiples. Yield compression offers slight DCF relief but sentiment trumps valuation today.",
-        "keyDriver": "nasdaq_weakness_risk_off"
-      },
-      {
-        "sector": "Mining & Materials",
-        "stocks": [
-          "Boliden",
-          "SSAB A"
-        ],
-        "direction": "NEGATIVE",
-        "magnitude": "Moderate",
-        "reason": "Copper -0.92% and gold -1.21% overnight. Despite gold normally benefiting from risk-off, both commodities down suggests broad commodity de-risking and growth concerns override safe-haven flows. ADX weakness reduces conviction.",
-        "keyDriver": "commodity_selloff_risk_off"
-      },
-      {
-        "sector": "Consumer & Retail",
-        "stocks": [
-          "H&M B",
-          "EVO Gaming"
-        ],
-        "direction": "NEGATIVE",
-        "magnitude": "Low",
-        "reason": "Weak EUR/SEK (-0.66%) pressures H&M sourcing costs. Risk-off sentiment and weak global growth reduce consumer discretionary appetite. Oil down 1.37% offers minimal offset.",
-        "keyDriver": "risk_off_weak_growth"
-      },
-      {
-        "sector": "Pharma",
-        "stocks": [
-          "AstraZeneca",
-          "Essity B"
-        ],
-        "direction": "POSITIVE",
-        "magnitude": "Low",
-        "reason": "Risk-off sentiment and VIX spike (+6.98%) favor defensive rotation into pharma. Yield compression also supports these names. However, weak ADX overall and no major bullish technical signals limit upside.",
-        "keyDriver": "risk_off_defensive"
-      },
-      {
-        "sector": "Real Estate",
-        "stocks": [
-          "Fastighets AB Balder",
-          "Castellum"
-        ],
-        "direction": "NEGATIVE",
-        "magnitude": "Low",
-        "reason": "Yield compression helps refinancing costs, but risk-off sentiment and weak ADX limit any bounce. Macro uncertainty and growth concerns remain headwinds.",
-        "keyDriver": "mixed_signals"
-      }
-    ],
-    "marketSnapshot": {
-      "DAX 40": {
-        "change": -0.562,
-        "corr": 0.89,
-        "region": "Europe"
-      },
-      "CAC 40": {
-        "change": 0.181,
-        "corr": 0.85,
-        "region": "Europe"
-      },
-      "FTSE 100": {
-        "change": 0.259,
-        "corr": 0.78,
-        "region": "Europe"
-      },
-      "S&P 500": {
-        "change": -0.305,
-        "corr": 0.52,
-        "region": "Americas"
-      },
-      "Dow Jones": {
-        "change": -0.253,
-        "corr": 0.51,
-        "region": "Americas"
-      },
-      "NASDAQ": {
-        "change": -1.375,
-        "corr": 0.49,
-        "region": "Americas"
-      },
-      "Nikkei 225": {
-        "change": -2.118,
-        "corr": 0.38,
-        "region": "Asia"
-      },
-      "Hang Seng": {
-        "change": 1.462,
-        "corr": 0.31,
-        "region": "Asia"
-      },
-      "Shanghai": {
-        "change": -1.436,
-        "corr": 0.22,
-        "region": "Asia"
-      }
-    },
-    "technicals": {
-      "rsi": {
-        "value": 49.47,
-        "signal": "neutral"
-      },
-      "macd": {
-        "macd": -3.4847,
-        "signal": -7.5441,
-        "histogram": 4.0594,
-        "crossover": "none",
-        "above_signal": true
-      },
-      "bollinger": {
-        "upper": 3320.22,
-        "middle": 3249.44,
-        "lower": 3178.66,
-        "pct_b": 0.618,
-        "band_width": 4.36,
-        "position": "upper_half"
-      },
-      "moving_averages": {
-        "ma50": 3268.33,
-        "ma50_pct": -0.07,
-        "above_ma50": false,
-        "ma200": 3157.3,
-        "ma200_pct": 3.45,
-        "above_ma200": true,
-        "cross": "none"
-      },
-      "adx": {
-        "adx": 2.14,
-        "plus_di": 29.43,
-        "minus_di": 30.72,
-        "trend_strength": "weak",
-        "bullish_trend": false
-      },
-      "stochastic": {
-        "k": 77.47,
-        "d": 80.97,
-        "zone": "neutral",
-        "k_above_d": false
-      },
-      "roc90": {
-        "value": 3.57,
-        "signal": "neutral"
-      },
-      "week52": {
-        "high52": 3335.94,
-        "low52": 2673.73,
-        "pct_from_high": -2.09,
-        "pct_from_low": 22.16,
-        "pct_of_range": 89.5
-      }
-    },
-    "technicalSummary": [
-      "MACD above signal",
-      "Above 200-MA (+3.5%)",
-      "Below 50-MA (-0.1%)",
-      "ADX 2 (weak trend, bearish bias)"
     ]
   }
 ]
