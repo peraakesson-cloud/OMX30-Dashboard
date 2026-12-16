@@ -3,8 +3,8 @@
     "date": "2026-12-16",
     "dateLabel": "Wed 16 Dec",
     "predicted": -0.2,
-    "actual": null,
-    "result": "pending",
+    "actual": 0.112,
+    "result": "miss",
     "confidence": "Low",
     "recommendation": "NEUTRAL",
     "technicalBias": "MIXED",
@@ -17,8 +17,8 @@
       "Oil collapse -3.36% pressures industrials-heavy OMX30"
     ],
     "narrative": "OMX30 faces headwinds from risk-off global sentiment despite maintaining bull structure above the 200-MA (+3.2%). The weighted correlation signal is deeply negative at -0.599%, with US equities down 1.3\u20131.6% and Asia selling off hard (Nikkei -2.53%). Technically, a MACD bearish crossover has triggered with histogram at -1.674, and VIX spiked 3.21%, flagging renewed anxiety. However, the weak ADX (9.4) means trend conviction is low\u2014reducing our confidence magnitude by 30%. Oil's -3.36% drop weighs on the 28% industrials allocation (Atlas Copco, Volvo, Sandvik), though defensive pharma (AstraZeneca, Essity) and gold-exposed Boliden offer minor offsets.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3291.61,
+    "magnitudeError": 0.312,
     "sectorImpacts": [
       {
         "sector": "Industrials",
