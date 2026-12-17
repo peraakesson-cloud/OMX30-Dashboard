@@ -3,8 +3,8 @@
     "date": "2026-12-17",
     "dateLabel": "Thu 17 Dec",
     "predicted": 0.6,
-    "actual": null,
-    "result": "pending",
+    "actual": 1.074,
+    "result": "correct",
     "confidence": "Medium",
     "recommendation": "BULLISH",
     "technicalBias": "NEUTRAL",
@@ -17,8 +17,8 @@
       "Stochastic oversold (K=15.5) signals mean reversion potential"
     ],
     "narrative": "OMX30 faces a constructive global setup with strong ex-Asia momentum, particularly from Japan (+2.99%) and tech strength (NASDAQ +1.48%), but technicals show caution. The index sits +1.4% above its 200-MA in confirmed bull regime yet trades -1.4% below the 50-MA with RSI at neutral 37.93 and Stochastic deeply oversold (K=15.5). Copper's explosive +4.55% jump and gold +1.67% provide direct tailwinds for Boliden and cyclical mining exposure. USD/SEK at 10.59 (+0.54%) strengthens the export case for heavyweight Industrials (28% weighting). Rising US yields (+116bps) are a double-edged sword: banks benefit from NIM widening, but tech and real estate face headwinds from DCF compression and refinancing costs. ADX at 22.4 with bearish DI bias and MACD below signal suggest conviction remains moderate\u2014expect range-bound consolidation with upside bias capped near 3180.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3245.44,
+    "magnitudeError": 0.474,
     "sectorImpacts": [
       {
         "sector": "Industrials",
