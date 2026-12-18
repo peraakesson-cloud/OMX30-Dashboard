@@ -3,8 +3,8 @@
     "date": "2026-12-18",
     "dateLabel": "Fri 18 Dec",
     "predicted": 0.8,
-    "actual": null,
-    "result": "pending",
+    "actual": 1.14,
+    "result": "correct",
     "confidence": "Medium",
     "recommendation": "BULLISH",
     "technicalBias": "NEUTRAL",
@@ -15,8 +15,8 @@
       "Copper +0.67% and stable energy supports industrials and materials complex"
     ],
     "narrative": "Global equity markets closed firmly bid overnight, led by NASDAQ strength (+4.14%), transmitting positive correlation signal of +1.367% to OMX30. OMX technicals remain anchored above 200-MA (+2.5%) but show MACD deterioration and ADX strength (26.8) with bearish directional bias\u2014conflicting signals warrant caution. Rising US 10Y yields (+155bps to 4.971%) create positive NIM tailwind for Nordic banks but compress tech valuations and real estate refinancing costs. VIX elevation to 20.85 suggests underlying risk-off mechanics despite headline optimism. The index sits 2.7% from 52-week highs in extended bull market, with neutral RSI (43.8) lacking conviction either direction.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3282.43,
+    "magnitudeError": 0.34,
     "sectorImpacts": [
       {
         "sector": "Banks",
