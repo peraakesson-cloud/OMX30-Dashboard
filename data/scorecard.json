@@ -3,8 +3,8 @@
     "date": "2026-12-21",
     "dateLabel": "Mon 21 Dec",
     "predicted": 0.6,
-    "actual": null,
-    "result": "pending",
+    "actual": 1.14,
+    "result": "correct",
     "confidence": "Medium",
     "recommendation": "BULLISH",
     "technicalBias": "NEUTRAL",
@@ -16,8 +16,8 @@
       "Weak ADX (10.9) and neutral RSI (49.56) suggest low conviction\u2014reduce magnitude by 30%"
     ],
     "narrative": "Global markets close strong overnight with broad-based equity gains (weighted signal +1.083%) and NASDAQ outperformance (+1.92%), signalling sustained risk appetite. OMX30 sits +3.6% above its 200-day MA in bull regime but technical confirmation is weak: MACD below signal, ADX at 10.9 (bearish DI bias), and RSI neutral at 49.56 indicate directionless momentum. Copper's +1.93% jump and Brent's pullback (-1.83%) create mixed input-cost signals for industrials. US 10Y yield climbing to 5.007% (+0.56%) presents a classic headwind for real estate and tech DCF compression, but banks benefit from wider NIM. VIX at 17.35 and elevated USD-10Y yields (geopolitical risk premium evident in news flow) warrant caution despite the bullish correlation backdrop.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3282.43,
+    "magnitudeError": 0.54,
     "sectorImpacts": [
       {
         "sector": "Banks",
