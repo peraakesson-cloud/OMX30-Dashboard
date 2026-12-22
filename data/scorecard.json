@@ -3,8 +3,8 @@
     "date": "2026-12-22",
     "dateLabel": "Tue 22 Dec",
     "predicted": 0.25,
-    "actual": null,
-    "result": "pending",
+    "actual": 0.482,
+    "result": "correct",
     "confidence": "Medium",
     "recommendation": "NEUTRAL_LEAN_BULLISH",
     "technicalBias": "NEUTRAL",
@@ -17,8 +17,8 @@
       "Copper +0.18% and stable commodities support industrial/mining exposure"
     ],
     "narrative": "OMX30 faces a mixed morning with European bourses rallying moderately but weak Asian closes and elevated VIX (+4.06%) creating headwinds. The 5.01% US 10Y yield is a double-edged sword: supportive for Swedish banks through NIM expansion but a DCF headwind for tech and growth sectors. OMX30 trades +3.7% above its 200-MA in bull regime, but ADX at 11.5 signals weak trend structure\u2014RSI 46 is neutral and MACD below signal line suggests limited upside momentum. Copper's modest +0.18% supports mining but gold's -1.14% decline mutes Boliden tailwinds. The correlation signal (+0.348%) is weak, warranting cautious positioning ahead of US Jobless Claims at 14:30 CET.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3319.44,
+    "magnitudeError": 0.232,
     "sectorImpacts": [
       {
         "sector": "Banks",
