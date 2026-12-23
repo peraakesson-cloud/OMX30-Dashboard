@@ -3,8 +3,8 @@
     "date": "2026-12-23",
     "dateLabel": "Wed 23 Dec",
     "predicted": 0.8,
-    "actual": null,
-    "result": "pending",
+    "actual": 1.859,
+    "result": "correct",
     "confidence": "Medium",
     "recommendation": "BULLISH",
     "technicalBias": "NEUTRAL",
@@ -17,8 +17,8 @@
       "Stochastic overbought (K=90) flags mean-reversion risk; ADX 1.2 (weak) reduces confidence"
     ],
     "narrative": "OMX30 enters the day riding a strong European wave with DAX and CAC outperforming, underpinned by a healthy 0.939% correlation signal. The index sits +5.3% above its 200-MA in bull regime, with MACD bullish crossover and price in upper Bollinger half providing technical support. However, Stochastic K at 90.0 signals overbought conditions and ADX at 1.2 (bearish DI bias) indicates weak trend conviction, requiring caution on magnitude. Oil's -5.11% decline removes a headwind for consumer/industrial margin, while copper strength (+0.98%) and USD/SEK resilience (+0.16%) favor exporters and materials. Watch for US Jobless Claims at 14:30 CET as a potential volatility catalyst into year-end.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3364.91,
+    "magnitudeError": 1.059,
     "sectorImpacts": [
       {
         "sector": "Banks",
