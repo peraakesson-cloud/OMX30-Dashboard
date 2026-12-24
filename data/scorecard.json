@@ -3,8 +3,8 @@
     "date": "2026-12-24",
     "dateLabel": "Thu 24 Dec",
     "predicted": 0.6,
-    "actual": null,
-    "result": "pending",
+    "actual": 1.37,
+    "result": "correct",
     "confidence": "Medium",
     "recommendation": "BULLISH",
     "technicalBias": "NEUTRAL_TO_BULLISH",
@@ -16,8 +16,8 @@
       "MACD bullish crossover and price +5.3% above 200-MA confirm structural uptrend; Stochastic K=89.9 flags overbought mean-reversion risk"
     ],
     "narrative": "OMX30 enters trading on a constructive global backdrop with DAX leading European strength (+1.41%) and weighted correlation bias +0.729%. Technicals remain constructive\u2014price trades +5.3% above the 200-day MA and MACD is in bullish crossover territory\u2014but overbought signals (Stochastic K=89.9, RSI 50.37 sitting neutral but Bollinger %B=0.81 in upper half) warrant caution on extension. Commodity tailwinds (copper +1.65%, gold +0.98%) and softer oil (-3.08%) favor industrials and mining while USD/SEK strength (+0.09%) supports export names. ADX=2.6 reflects weak trend structure; watch for consolidation or mild pullback near 3123 support before next leg. VIX compression (-0.64% to 15.58) and US 10Y yield +3.4bps create mixed signals: banks benefit from wider NIM but real estate and defensives may face refinancing headwinds.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3364.91,
+    "magnitudeError": 0.77,
     "sectorImpacts": [
       {
         "sector": "Industrials",
