@@ -3,8 +3,8 @@
     "date": "2026-12-25",
     "dateLabel": "Fri 25 Dec",
     "predicted": 0.4,
-    "actual": null,
-    "result": "pending",
+    "actual": 1.37,
+    "result": "correct",
     "confidence": "Medium",
     "recommendation": "BULLISH",
     "technicalBias": "NEUTRAL",
@@ -17,8 +17,8 @@
       "Stochastic overbought (K=89.9) and weak ADX (2.6) signal consolidation risk and reduced directional conviction"
     ],
     "narrative": "OMX30 opens to European strength with DAX rallying +1.41% overnight, anchoring a +0.528% correlation signal across risk assets. The index remains firmly in bull market structure, trading +5.3% above the 200-day moving average with MACD confirmation via bullish crossover (hist +2.950). However, technical momentum shows conflicting signals: Stochastic K at 89.9 is deeply overbought, RSI neutral at 50.37, and ADX critically weak at 2.6\u2014triggering our confidence reduction rule and suggesting consolidation rather than extension. Copper and gold strength (+0.81%/+0.78%) provide tailwinds for mining and industrial exporters, though USD/SEK weakness (-0.23%) poses headwinds for Volvo, Atlas Copco, and Ericsson. Christmas liquidity context demands caution near upper Bollinger band.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3364.91,
+    "magnitudeError": 0.97,
     "sectorImpacts": [
       {
         "sector": "Industrials",
