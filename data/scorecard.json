@@ -3,8 +3,8 @@
     "date": "2026-12-29",
     "dateLabel": "Tue 29 Dec",
     "predicted": 0.2,
-    "actual": null,
-    "result": "pending",
+    "actual": 0.101,
+    "result": "correct",
     "confidence": "Low",
     "recommendation": "NEUTRAL",
     "technicalBias": "NEUTRAL_TO_BEARISH",
@@ -17,8 +17,8 @@
       "Geopolitical risk (Cuba escalation) elevating volatility"
     ],
     "narrative": "OMX30 faces conflicting signals on Tuesday morning. While the index sits +5.6% above its 200-day MA in technical bull mode, the ADX reading of 2.1 (well below 18) mandates a 30% confidence reduction on magnitude. Stochastic K/D at 93.6/93.5 flashes overbought, raising mean-reversion risk. Asia's strength (+0.5% to +1.35%) and DAX's modest gain (+0.03%) provide tentative support, but US yields have spiked 52bps and VIX jumped 240bps, reflecting Cuba-strike geopolitical anxiety. The correlation signal (+0.063%) is marginally bullish but fragile given macro cross-currents.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3380.52,
+    "magnitudeError": 0.099,
     "sectorImpacts": [
       {
         "sector": "Banks",
