@@ -3,8 +3,8 @@
     "date": "2026-12-30",
     "dateLabel": "Wed 30 Dec",
     "predicted": 0.2,
-    "actual": null,
-    "result": "pending",
+    "actual": 0.005,
+    "result": "partial",
     "confidence": "Low",
     "recommendation": "NEUTRAL",
     "technicalBias": "MIXED",
@@ -16,8 +16,8 @@
       "Copper surge (+2.35%) and stable gold offset by tech sector headwinds from NASDAQ decline"
     ],
     "narrative": "OMX30 faces conflicting signals on the final trading day of 2026. While European bourses posted modest gains and copper rallied 2.35%, the NASDAQ's 0.61% decline and overbought Stochastic readings (K=94.9, D=95.6) warn of mean reversion risk. The index sits 100% of its 52-week range with weak ADX (4.8), reducing technical conviction by 30% per protocol. USD/SEK strength to 10.59 (+0.87%) should benefit industrial exporters like Volvo and Atlas Copco, but this is offset by NASDAQ weakness pressuring Ericsson and Hexagon sentiment. Oil's 4.64% drop removes input-cost headwinds for industrials and consumers, yet thin year-end liquidity and overbought conditions suggest caution.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3380.71,
+    "magnitudeError": 0.195,
     "sectorImpacts": [
       {
         "sector": "Industrials",
