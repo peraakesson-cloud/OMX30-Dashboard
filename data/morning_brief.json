@@ -1,22 +1,33 @@
 {
-  "date": "2026-12-29",
-  "dateLabel": "Tuesday 29 December 2026",
-  "generatedAt": "14:01 UTC",
+  "date": "2026-12-30",
+  "dateLabel": "Wednesday 30 December 2026",
+  "generatedAt": "13:13 UTC",
   "recommendation": "NEUTRAL",
   "confidence": "Low",
   "expectedMove": "+0.2%",
-  "correlationBias": "SLIGHTLY_BULLISH",
-  "technicalBias": "NEUTRAL_TO_BEARISH",
-  "narrative": "OMX30 faces conflicting signals on Tuesday morning. While the index sits +5.6% above its 200-day MA in technical bull mode, the ADX reading of 2.1 (well below 18) mandates a 30% confidence reduction on magnitude. Stochastic K/D at 93.6/93.5 flashes overbought, raising mean-reversion risk. Asia's strength (+0.5% to +1.35%) and DAX's modest gain (+0.03%) provide tentative support, but US yields have spiked 52bps and VIX jumped 240bps, reflecting Cuba-strike geopolitical anxiety. The correlation signal (+0.063%) is marginally bullish but fragile given macro cross-currents.",
-  "morningBrief": "OMX30 likely opens flat to slightly positive, anchored by overbought technicals and weak trend confirmation (ADX 2.1). Key level to watch: 3123 (yesterday close) with resistance at 3180 (50-MA); support at 3085 (lower Bollinger). Banks catch a bid from +52bps US 10Y (NIM tailwind), but tech/telecom (Ericsson, Hexagon) lag NASDAQ weakness. Exporters (Volvo, Atlas Copco) supported by USD/SEK +0.42%, but copper strength is narrow \u2014 watch Boliden for outsized gains on +1.6% copper rally. VIX elevated; expect choppy, range-bound trade. Cuba headlines remain tail risk; any escalation triggers immediate flight-to-quality into defensives (AstraZeneca, Essity). Jobless Claims at 14:30 CET may reignite rate-cut debate.",
+  "correlationBias": "BULLISH",
+  "technicalBias": "MIXED",
+  "narrative": "OMX30 faces conflicting signals on the final trading day of 2026. While European bourses posted modest gains and copper rallied 2.35%, the NASDAQ's 0.61% decline and overbought Stochastic readings (K=94.9, D=95.6) warn of mean reversion risk. The index sits 100% of its 52-week range with weak ADX (4.8), reducing technical conviction by 30% per protocol. USD/SEK strength to 10.59 (+0.87%) should benefit industrial exporters like Volvo and Atlas Copco, but this is offset by NASDAQ weakness pressuring Ericsson and Hexagon sentiment. Oil's 4.64% drop removes input-cost headwinds for industrials and consumers, yet thin year-end liquidity and overbought conditions suggest caution.",
+  "morningBrief": "OMX30 opens with conflicting cues: European optimism tempered by US tech weakness and overbought technicals warrant a cautious stance. Watch 3123 (pivot) with support at 3085 (lower Bollinger) and resistance capped at 3180 (50-MA); weak ADX (4.8) means lower conviction on breakouts. USD/SEK at 10.59 favors Volvo B and Atlas Copco A, but NASDAQ sentiment drag limits upside. Copper +2.35% lifts Boliden but gold's -0.77% retreat dulls mining tailwinds. Banks (SEB A, Handelsbanken A) see modest NIM support from US 10Y at 5.064%, though year-end position-squaring may dominate. Oil's sharp -4.64% drop (Brent 85.22) reduces cost pressures but signals demand concerns\u2014watch energy and consumer spending themes. Jobless Claims at 14:30 CET offer late liquidity; thin holiday trading suggests range-bound tape.",
   "drivers": [
-    "Weak ADX (2.1) reduces directional conviction by 30%",
-    "Stochastic overbought (K/D ~93.5) signals mean reversion risk",
-    "Positive Asia close and DAX resilience offset NASDAQ weakness",
-    "USD/SEK strength benefits exporters but yields up pressures DCF",
-    "Geopolitical risk (Cuba escalation) elevating volatility"
+    "European strength (+0.27% DAX) vs US weakness (NASDAQ -0.61%) creating mixed signals",
+    "USD/SEK strength (+0.87%) supports exporters but overbought technicals (Stochastic K=94.9) signal mean reversion risk",
+    "Oil selloff (-4.64% Brent) reduces input cost pressure but weak ADX (4.8) limits conviction",
+    "Copper surge (+2.35%) and stable gold offset by tech sector headwinds from NASDAQ decline"
   ],
   "sectorImpacts": [
+    {
+      "sector": "Industrials",
+      "stocks": [
+        "Atlas Copco A",
+        "Volvo B",
+        "Sandvik"
+      ],
+      "direction": "POSITIVE",
+      "magnitude": "Moderate",
+      "reason": "USD/SEK +0.87% to 10.59 boosts exporter profitability; Brent -4.64% eases input costs.",
+      "keyDriver": "strong_USD_SEK_oil_down"
+    },
     {
       "sector": "Banks",
       "stocks": [
@@ -25,44 +36,40 @@
         "Swedbank A"
       ],
       "direction": "POSITIVE",
-      "magnitude": "Moderate",
-      "reason": "US 10Y yield +52bps to 5.062% expands net interest margin forecasts; Swedish mortgage/lending spreads likely widen.",
+      "magnitude": "Low",
+      "reason": "US 10Y yield 5.064% (+0.56%) widens NIM expectations, though thin holiday liquidity limits magnitude.",
       "keyDriver": "yields_up"
     },
     {
       "sector": "Tech & Telecom",
       "stocks": [
         "Ericsson B",
-        "Hexagon B",
-        "Sinch"
+        "Hexagon B"
       ],
       "direction": "NEGATIVE",
-      "magnitude": "Moderate",
-      "reason": "NASDAQ -0.38% and rising rates compress DCF valuations; sentiment contagion from US tech selloff.",
-      "keyDriver": "nasdaq_down_yields_up"
-    },
-    {
-      "sector": "Industrials",
-      "stocks": [
-        "Atlas Copco A",
-        "Volvo B",
-        "Sandvik"
-      ],
-      "direction": "MIXED",
       "magnitude": "Low",
-      "reason": "USD/SEK +0.42% aids export pricing, offsetting oil downside (-2.4% Brent) on input-cost front. Net impact muted.",
-      "keyDriver": "strong_usd_sek"
+      "reason": "NASDAQ -0.61% creates negative sentiment spillover; ADX weakness (4.8) limits conviction.",
+      "keyDriver": "NASDAQ_down_weak_conviction"
     },
     {
       "sector": "Mining & Materials",
       "stocks": [
-        "Boliden",
-        "SSAB A"
+        "Boliden"
       ],
       "direction": "POSITIVE",
-      "magnitude": "Strong",
-      "reason": "Copper +1.6% and gold +0.05% provide direct revenue lift; Boliden particularly sensitive to copper moves.",
-      "keyDriver": "copper_gold_up"
+      "magnitude": "Moderate",
+      "reason": "Copper +2.35% is strong tailwind for direct revenue; gold -0.77% partial offset.",
+      "keyDriver": "copper_up"
+    },
+    {
+      "sector": "Consumer & Retail",
+      "stocks": [
+        "H&M B"
+      ],
+      "direction": "NEUTRAL",
+      "magnitude": "Low",
+      "reason": "Oil down eases consumer spending pressure, but EUR/SEK +0.18% (weak EUR) raises sourcing costs; net neutral.",
+      "keyDriver": "oil_down_vs_weak_EUR"
     },
     {
       "sector": "Real Estate",
@@ -72,237 +79,222 @@
       ],
       "direction": "NEGATIVE",
       "magnitude": "Low",
-      "reason": "Refinancing costs pressured by 50bps+ yield move; long-duration liabilities reprice higher.",
+      "reason": "US 10Y yields rising (+0.56%) pressures refinancing costs, though Swedish rate expectations stable.",
       "keyDriver": "yields_up"
-    },
-    {
-      "sector": "Pharma & Defensive",
-      "stocks": [
-        "AstraZeneca",
-        "Essity B"
-      ],
-      "direction": "POSITIVE",
-      "magnitude": "Moderate",
-      "reason": "Geopolitical risk (Cuba escalation) favors flight-to-safety rotation into stable, non-cyclical names.",
-      "keyDriver": "risk_off_defensive_rotation"
     }
   ],
   "watchList": [
     {
       "stock": "Boliden",
       "action": "WATCH_LONG",
-      "reason": "Copper +1.6% is the strongest commodity signal; gold also positive. Direct operating leverage to metals complex.",
-      "catalyst": "Commodities_strength"
+      "reason": "Copper +2.35% is direct revenue driver; watch for continued upside if metals hold strength.",
+      "catalyst": "Commodities_copper_rally"
     },
     {
       "stock": "Volvo B",
-      "action": "WATCH_NEUTRAL",
-      "reason": "USD/SEK +0.42% supports export realization; Brent -2.4% eases input costs, but weak ADX limits conviction.",
-      "catalyst": "FX_commodity_cross_winds"
+      "action": "WATCH_LONG",
+      "reason": "USD/SEK +0.87% boosts export competitiveness; watch 50-MA resistance at 3180 for index breakout signal.",
+      "catalyst": "FX_strength_exporter_bid"
     },
     {
       "stock": "Ericsson B",
       "action": "WATCH_SHORT",
-      "reason": "NASDAQ weakness and rising rates both headwinds; tech sentiment fragile. Flag if breaks below moving average support.",
-      "catalyst": "NASDAQ_contagion_DCF_pressure"
-    },
-    {
-      "stock": "AstraZeneca",
-      "action": "WATCH_LONG",
-      "reason": "Defensive trade if geopolitical anxiety spikes further; VIX already up 240bps. Monitor as risk-off indicator.",
-      "catalyst": "Risk_off_Cuba_escalation"
+      "reason": "NASDAQ -0.61% creates negative sentiment; overbought technicals (RSI 54.5, Stochastic K=94.9) warn of pullback.",
+      "catalyst": "Tech_sentiment_overbought_conditions"
     },
     {
       "stock": "SEB A",
       "action": "WATCH_LONG",
-      "reason": "NIM expansion from 50bps+ yield move; banking sector resilience amid broader uncertainty.",
-      "catalyst": "Rates_up_NIM_tailwind"
+      "reason": "US 10Y yields +0.56% support NIM expansion; watch for year-end positioning flows.",
+      "catalyst": "Rates_NIM_support"
+    },
+    {
+      "stock": "H&M B",
+      "action": "WATCH_NEUTRAL",
+      "reason": "Mixed drivers: oil down helps consumer, but weak EUR/SEK (11.23 +0.18%) raises sourcing costs; net effect unclear.",
+      "catalyst": "FX_commodity_offset"
     }
   ],
   "keyLevels": {
-    "resistance": "3180 (50-MA); 3200 (psychological / recent high zone)",
-    "pivot": "3123 (yesterday close)",
-    "support": "3085 (lower Bollinger Band); 3050 (200-MA lower guardrail)"
+    "support": "3085 (lower Bollinger band; weak ADX reduces conviction)",
+    "resistance": "3180 (50-MA); 3200 (psychological; overbought signal)",
+    "pivotWatch": "3123 (yesterday close; break above targets 3140-3150)"
   },
-  "econCalendarAlert": "US Jobless Claims at 14:30 CET (forecast: 220K; prior: 221K). Critical for rate-cut narrative if print surprises lower. No major Swedish data releases today.",
-  "topRisk": "Cuba geopolitical escalation triggers VIX spike and broad equity selloff. Risk-off rotation could overwhelm commodity tailwinds and export FX benefits. US rates spike beyond 5.1% = additional tech/REIT compression. ADX weakness means rallies are fragile and reversals fast.",
+  "econCalendarAlert": "US Jobless Claims at 14:30 CET (holiday-week volatility expected; thin liquidity). No major Swedish economic data. Year-end trading thin; watch for position-squaring flows.",
+  "topRisk": "Overbought technicals (Stochastic K=94.9, D=95.6) + weak ADX (4.8) signal mean reversion pullback risk. Geopolitical escalation (Cuba tensions) could spike VIX (currently 15.52) and trigger risk-off liquidation. Year-end liquidity thin; watch for gap moves on thin volume.",
   "technicalSummary": [
-    "Bull regime but ADX 2.1 (weak, bearish DI bias) = reduce confidence 30%",
-    "Above 200-MA +5.6%, above 50-MA +2.7% (constructive structure)",
-    "RSI 53.1 neutral, no mean-reversion alarm yet",
-    "Stochastic K/D 93.6/93.5 overbought; watch for pullback",
-    "MACD above signal (bullish), histogram +8.871 (but weaken on ADX rule)",
-    "Bollinger %B 0.81 upper half; width 5.73% moderate",
-    "52W: 100% of range, +0.0% from high = at resistance",
-    "Expect range-bound, choppy trade near 3123\u20133180 until geopolitical winds clarify"
+    "Bull market regime (+5.7% vs 200-MA) BUT overbought on Stochastic (K=94.9)",
+    "MACD above signal (bullish) offset by weak ADX (4.8; reduced conviction by 30%)",
+    "RSI 54.53 neutral but Bollinger %B=0.81 (upper band pressure) flags overextension",
+    "52-week range at 100% with 0.0% from high\u2014room limited on upside"
   ],
   "marketSnapshot": {
     "DAX 40": {
-      "change": 0.029,
-      "last": 26462.1602,
+      "change": 0.265,
+      "last": 26563.9395,
       "corr": 0.89,
       "region": "Europe"
     },
     "CAC 40": {
-      "change": -0.096,
-      "last": 8393.0898,
+      "change": 0.005,
+      "last": 8396.4697,
       "corr": 0.85,
       "region": "Europe"
     },
     "FTSE 100": {
-      "change": -0.036,
-      "last": 10934.0303,
+      "change": 0.108,
+      "last": 10957.3398,
       "corr": 0.78,
       "region": "Europe"
     },
     "S&P 500": {
-      "change": -0.161,
-      "last": 7418.9702,
+      "change": -0.345,
+      "last": 7393.3999,
       "corr": 0.52,
       "region": "Americas"
     },
     "Dow Jones": {
-      "change": -0.113,
-      "last": 50481.9219,
+      "change": -0.051,
+      "last": 50455.9414,
       "corr": 0.51,
       "region": "Americas"
     },
     "NASDAQ": {
-      "change": -0.383,
-      "last": 25090.6309,
+      "change": -0.615,
+      "last": 24936.3301,
       "corr": 0.49,
       "region": "Americas"
     },
     "Nikkei 225": {
-      "change": 1.349,
-      "last": 60755.8086,
+      "change": 0.501,
+      "last": 61060.4609,
       "corr": 0.38,
       "region": "Asia"
     },
     "Hang Seng": {
-      "change": 0.503,
-      "last": 22496.0898,
+      "change": 1.012,
+      "last": 22723.8105,
       "corr": 0.31,
       "region": "Asia"
     },
     "Shanghai": {
-      "change": 0.249,
-      "last": 3562.5017,
+      "change": 0.591,
+      "last": 3583.5686,
       "corr": 0.22,
       "region": "Asia"
     }
   },
   "otherData": {
     "Brent Oil": {
-      "change": -2.396,
-      "last": 87.99
+      "change": -4.644,
+      "last": 85.22
     },
     "Gold": {
-      "change": 0.05,
-      "last": 3604.8999
+      "change": -0.766,
+      "last": 3536.8999
     },
     "Copper": {
-      "change": 1.603,
-      "last": 5.4815
+      "change": 2.352,
+      "last": 5.5045
     },
     "US 10Y Yield": {
-      "change": 0.516,
-      "last": 5.062
+      "change": 0.556,
+      "last": 5.064
     },
     "VIX": {
-      "change": 2.398,
-      "last": 15.8
+      "change": -0.193,
+      "last": 15.52
     },
     "EUR/SEK": {
-      "change": 0.214,
-      "last": 11.2416
+      "change": 0.184,
+      "last": 11.2304
     },
     "USD/SEK": {
-      "change": 0.422,
-      "last": 10.5329
+      "change": 0.871,
+      "last": 10.5943
     },
     "EUR/USD": {
-      "change": -0.222,
-      "last": 1.0675
+      "change": -0.679,
+      "last": 1.0603
     },
     "DXY": {
-      "change": 0.013,
-      "last": 106.414
+      "change": 0.123,
+      "last": 106.941
     }
   },
   "newsHeadlines": [
     {
       "source": "FT Markets",
-      "title": "World leaders intensify condemnation of US strikes on Cuba",
-      "description": "British Prime Minister Andy Burnham says London \u2018can\u2019t support\u2019 American attack"
+      "title": "Cuba\u2019s president says he will not \u2018kneel before the empire\u2019 after US strikes",
+      "description": "Remarks are a defiant indication that the communist government will not capitulate to Washington\u2019s demands"
     },
     {
       "source": "FT Markets",
-      "title": "Trump set for showdown with Congress over Cuba strikes",
-      "description": "Democrats promise motion to curtail military force, setting up clash over president\u2019s powers"
+      "title": "Trump says US in \u2018extremely good talks\u2019 with Cuba",
+      "description": "President gathers Latin American allies in a show of defiance against global criticism of air strikes"
     },
     {
       "source": "FT Markets",
-      "title": "Who really is in charge in Cuba?",
-      "description": "Communist regime\u2019s complex power structure has hampered negotiations with the US"
+      "title": "How Trump is ravaging the Cuban economy",
+      "description": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island\u2019s connections to other nations"
     },
     {
       "source": "FT Markets",
-      "title": "Cuba \u2014 and Trump\u2019s craving to appear strong",
-      "description": "The world should be on notice about the US president\u2019s escalating bias for chaos"
+      "title": "Rubio and the political perils of Trump\u2019s Cuba offensive",
+      "description": "US secretary of state\u2019s decades-long campaign against regime could complicate campaign for presidency in 2028"
     }
   ],
   "technicals": {
     "rsi": {
-      "value": 53.11,
+      "value": 54.53,
       "signal": "neutral"
     },
     "macd": {
-      "macd": 15.1872,
-      "signal": 6.3165,
-      "histogram": 8.8707,
+      "macd": 19.0093,
+      "signal": 8.8864,
+      "histogram": 10.1229,
       "crossover": "none",
       "above_signal": true
     },
     "bollinger": {
-      "upper": 3413.83,
-      "middle": 3318.73,
-      "lower": 3223.63,
-      "pct_b": 0.812,
-      "band_width": 5.73,
+      "upper": 3422.24,
+      "middle": 3322.65,
+      "lower": 3223.07,
+      "pct_b": 0.808,
+      "band_width": 5.99,
       "position": "upper_half"
     },
     "moving_averages": {
-      "ma50": 3289.22,
-      "ma50_pct": 2.7,
+      "ma50": 3291.6,
+      "ma50_pct": 2.81,
       "above_ma50": true,
-      "ma200": 3199.17,
-      "ma200_pct": 5.59,
+      "ma200": 3200.96,
+      "ma200_pct": 5.72,
       "above_ma200": true,
       "cross": "none"
     },
     "adx": {
-      "adx": 2.12,
-      "plus_di": 34.32,
-      "minus_di": 35.81,
+      "adx": 4.8,
+      "plus_di": 33.66,
+      "minus_di": 37.05,
       "trend_strength": "weak",
       "bullish_trend": false
     },
     "stochastic": {
-      "k": 93.59,
-      "d": 93.46,
+      "k": 94.89,
+      "d": 95.56,
       "zone": "overbought",
-      "k_above_d": true
+      "k_above_d": false
     },
     "roc90": {
-      "value": 2.6,
+      "value": 2.83,
       "signal": "neutral"
     },
     "week52": {
-      "high52": 3378.07,
-      "low52": 2863.64,
+      "high52": 3384.07,
+      "low52": 2863.92,
       "pct_from_high": 0.0,
-      "pct_from_low": 17.96,
+      "pct_from_low": 18.16,
       "pct_of_range": 100.0
     }
   }
