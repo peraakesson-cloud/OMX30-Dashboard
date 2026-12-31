@@ -3,8 +3,8 @@
     "date": "2026-12-31",
     "dateLabel": "Thu 31 Dec",
     "predicted": 0.2,
-    "actual": null,
-    "result": "pending",
+    "actual": 0.006,
+    "result": "partial",
     "confidence": "Low",
     "recommendation": "NEUTRAL",
     "technicalBias": "MIXED",
@@ -16,8 +16,8 @@
       "Oil/copper strength benefits industrials and mining but tempered by NASDAQ weakness (-0.83%)"
     ],
     "narrative": "OMX30 enters year-end trade in technical contradiction: bull regime positioning (+5.6% above 200-MA, MACD positive) is offset by extreme overbought conditions (Stochastic K/D at 93/95) and weak ADX (4.8), indicating trend exhaustion. Global backdrop deteriorated overnight with S&P 500 -0.84%, Dow -0.98%, and NASDAQ -0.83%, while VIX jumped 6.42% to 17.9 on Trump-Iran tensions and new tariff risks. USD/SEK +0.55% and EUR/SEK +0.09% provide modest tailwind for Swedish exporters, but weak correlation signal (-0.17%) and risk-off undertones limit upside. At 3123, OMX30 sits at 52-week highs (+0.0% from peak) with limited margin for error. ADX weakness below 18 reduces all directional signals by 30%.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3380.71,
+    "magnitudeError": 0.194,
     "sectorImpacts": [
       {
         "sector": "Industrials",
