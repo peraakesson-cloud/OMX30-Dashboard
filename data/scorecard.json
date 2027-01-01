@@ -3,8 +3,8 @@
     "date": "2027-01-01",
     "dateLabel": "Fri 01 Jan",
     "predicted": 0.2,
-    "actual": null,
-    "result": "pending",
+    "actual": 0.006,
+    "result": "partial",
     "confidence": "Low",
     "recommendation": "NEUTRAL",
     "technicalBias": "NEUTRAL_WITH_CAUTION",
@@ -17,8 +17,8 @@
       "VIX spike +5.17% to 17.69 indicates rising risk aversion"
     ],
     "narrative": "OMX30 faces conflicting signals on the morning of 01 Jan 2027. While technicals show bull market structure (+5.6% vs 200-MA, MACD above signal), the index is dangerously overbought on Stochastic (K=93.1) with weak ADX (4.8) limiting conviction. US markets closed sharply negative (-0.90% S&P500, -0.96% NASDAQ), creating headwind despite European peers showing resilience (DAX +0.34%). The negative correlation signal (-0.170%) and VIX surge (+5.17%) suggest risk-off mood is building. Strong USD/SEK (+0.67%) helps exporters but cannot overcome sentiment deterioration and NASDAQ weakness hitting Ericsson/Hexagon. At 52W highs with 100% range penetration, OMX30 faces profit-taking and mean reversion pressure.",
-    "omxClose": null,
-    "magnitudeError": null,
+    "omxClose": 3380.71,
+    "magnitudeError": 0.194,
     "sectorImpacts": [
       {
         "sector": "Banks",
